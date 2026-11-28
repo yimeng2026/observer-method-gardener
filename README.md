@@ -104,6 +104,7 @@
 - 所有提议默认 `proposal/analogy`，不得修改硬约束或升级全局证据。
 - `readyForTraining=false`，公开可读不等于允许训练。
 - 年度代表案例总评已定稿；全图语义审阅尚未完成，本版本不是最终年度蒸馏模型。
+证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
 
 ## 花园接口
 
